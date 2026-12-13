@@ -52,5 +52,4 @@ If this policy ever changes, the new version will be posted on this page with a 
 
 ## Contact
 
-Questions or concerns? Open an issue at
-[github.com/huloma-app/smile-lab-privacy/issues](https://github.com/huloma-app/smile-lab-privacy/issues).
+Questions or concerns? Email **hulomaenterprises+smile@gmail.com**.
