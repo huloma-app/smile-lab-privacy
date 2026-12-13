@@ -1,17 +1,17 @@
 ---
-title: Smile Lab Privacy Policy
+title: Smile Your Way Privacy Policy
 ---
 
-# Smile Lab: Privacy Policy
+# Smile Your Way: Privacy Policy
 
 _Last updated: December 12, 2026_
 
-Smile Lab ("the app") is a small daily lift: you smile, and the app shows you a kind message.
+Smile Your Way ("the app") is a small daily lift: you smile, and the app shows you a kind message.
 It was built to respect your privacy completely.
 
 ## The short version
 
-**Smile Lab does not collect, store on a server, share or sell any of your information.**
+**Smile Your Way does not collect, store on a server, share or sell any of your information.**
 Everything the app does happens on your own device.
 
 ## Camera
